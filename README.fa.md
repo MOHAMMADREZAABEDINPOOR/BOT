@@ -1,163 +1,73 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX EDGE BOT: an AI assistant connected to an edge-network cloud" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🤖 PIMX EDGE BOT
+<!-- PIMX README · BOT · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX EDGE BOT: یک دستیار با حافظه و یادآور، روی Edge."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-دستیار هوش مصنوعی تلگرام به شکل Cloudflare Worker با مسیریابی سرویس‌دهنده، حافظه گفتگو، یادآوری و ابزار منطقه زمانی کاربر.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="منو"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/BOT) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک Worker، بدون سرور"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🤖 تجربه | ربات تلگرام و ابزارهای همراه آن |
-| 🧰 فناوری | `Node.js` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-numbers.fa.svg" width="100%" alt="با عدد"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-features.fa.svg" width="100%" alt="چه کارهایی بلده"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-spotlight.fa.svg" width="100%" alt="نیمکت ذخیره برای مدل‌های خراب"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-chat.fa.svg" width="100%" alt="یک یادآور، با زبان ساده"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-flow.fa.svg" width="100%" alt="زنجیره‌ی جایگزینی"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| ⌨️ کنترل | وب‌هوک تلگرام و پردازش دکمه‌های تعاملی |
-| 🧠 هوشمندی | آداپتور چند سرویس‌دهنده و فهرست مدل قابل تنظیم |
-| ⚡ روند کار | حافظه، تنظیمات و ثبت مصرف در KV |
-| 🗓️ برنامه‌ریزی | یادآوری Cron و تبدیل منطقه زمانی |
+<p align="center"><img src="assets/pimx-readme/08-spotlight.fa.svg" width="100%" alt="فقط تلگرام راه داره"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-commands.fa.svg" width="100%" alt="باهاش حرف بزن"/></p>
 
-## 🧰 پشته فنی
+<p align="center"><img src="assets/pimx-readme/10-config.fa.svg" width="100%" alt="رازهایی که می‌خونه"/></p>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| Node.js | `package.json` |
+<a id="getting-started"></a>
 
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/11-quick.fa.svg" width="100%" alt="نسخه‌ی خودت رو بالا بیار"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/BOT.git
 cd BOT
-
 npm install
-npm run dev
+npx wrangler kv namespace create MEMORY
+# store BOT_TOKEN, WEBHOOK_SECRET and a provider key with: npx wrangler secret put <NAME>
+npm run deploy
+./set-webhook.sh <BOT_TOKEN> <WORKER_URL> [WEBHOOK_SECRET]
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/12-tree.fa.svg" width="100%" alt="داخل src"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/13-limits.fa.svg" width="100%" alt="جایی که متوقف می‌شه"/></p>
 
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
+<p align="center"><img src="assets/pimx-readme/14-faq.fa.svg" width="100%" alt="از سازنده‌ی ربات بپرس"/></p>
 
-| نام | کاربرد |
-|---|---|
-| `BOT_TOKEN` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `BYNARA_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `GEMINI_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `GROQ_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `MISTRAL_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `OPENROUTER_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `WEBHOOK_SECRET` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
+<p align="center"><img src="assets/pimx-readme/15-related.fa.svg" width="100%" alt="ربات‌های دیگه‌ی PIMX"/></p>
 
-اتصال‌های میزبانی: `MEMORY`.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX AGENT BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-bot"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="TELEGRAM × GEMINI"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SAVE_BOT"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX SAVE BOT"/></a>
+</p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/16-credits.fa.svg" width="100%" alt="اعتبارها"/></p>
 
-## 🎯 استفاده
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-فضای MEMORY در KV بسازید، BOT_TOKEN، WEBHOOK_SECRET و کلید حداقل یک سرویس را تنظیم، سپس استقرار و وب‌هوک تلگرام را ثبت کنید. برای یادآوری منطقه زمانی کاربر را تعیین کنید.
-
-<a id="ساختار-پروژه"></a>
-
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`docs/`](docs/) | راهنمای تکمیلی |
-| [`src/`](src/) | کد برنامه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`set-webhook.sh`](set-webhook.sh) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.toml`](wrangler.toml) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-```
-
-</div>
-
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-اتصال KV را با شناسه منبع خودتان تنظیم و اسرار را با Wrangler secret ذخیره کنید. Worker را مستقر و در ربات وب‌هوک HTTPS را ثبت کنید. شناسه موجود در تنظیم مخزن را منبع خود فرض نکنید.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-محدودیت Worker و سهمیه سرویس‌دهنده برقرار است. فهرست مدل ممکن است نیاز به به‌روزرسانی داشته باشد. توابع رسانه در src/cf.js در این نسخه غیرفعال هستند.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- خطای سرویس یا ورود: اعتبارنامه و مدل و سرویس انتخابی را بررسی کنید.
-- پیام تلگرام نمی‌رسد: حالت polling و وب‌هوک و نمونه همزمان را بررسی کنید.
-- وابستگی غایب: از manifest استفاده یا در نبود آن importها را بررسی کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🤖 **PIMX EDGE BOT** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>

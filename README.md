@@ -1,151 +1,65 @@
-<div align="center">
+<!-- PIMX README · BOT · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX EDGE BOT: An assistant with memory and reminders, on the edge."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX EDGE BOT: an AI assistant connected to an edge-network cloud" />
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="menu"/></p>
 
-**[English](README.md) · [فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="one worker, no server"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-numbers.svg" width="100%" alt="by the numbers"/></p>
 
-# 🤖 PIMX EDGE BOT
+<p align="center"><img src="assets/pimx-readme/04-features.svg" width="100%" alt="what it can do"/></p>
 
-A Telegram AI assistant implemented as a Cloudflare Worker, with provider routing, chat memory, reminders and per-user timezone helpers.
+<p align="center"><img src="assets/pimx-readme/05-spotlight.svg" width="100%" alt="a bench for broken models"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/BOT) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [Static artwork](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/06-chat.svg" width="100%" alt="a reminder, in plain words"/></p>
 
-| At a glance | Details |
-|:---|:---|
-| 🤖 Experience | Telegram bot and its supporting tools |
-| 🧰 Built with | `Node.js` |
-| 🌐 Documentation | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/07-flow.svg" width="100%" alt="the fallback chain"/></p>
 
-[✨ Features](#features) · [🚀 Getting started](#getting-started) · [⚙️ Configuration](#configuration) · [🌍 Deployment](#deployment)
+<p align="center"><img src="assets/pimx-readme/08-spotlight.svg" width="100%" alt="only Telegram gets in"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/09-commands.svg" width="100%" alt="talk to it"/></p>
 
-<a id="features"></a>
-
-## ✨ Features
-
-| Area | Included capability |
-|:---|:---|
-| ⌨️ Controls | Telegram webhook and inline keyboard handlers |
-| 🧠 Intelligence | Multiple provider adapters and configurable model catalog |
-| ⚡ Workflow | KV-backed memory, settings and usage records |
-| 🗓️ Planning | Cron reminders and timezone conversion |
-
-<a id="stack"></a>
-
-## 🧰 Stack
-
-| Tool | Version / source |
-|---|---|
-| Node.js | `package.json` |
+<p align="center"><img src="assets/pimx-readme/10-config.svg" width="100%" alt="secrets it reads"/></p>
 
 <a id="getting-started"></a>
 
-## 🚀 Getting started
+<p align="center"><img src="assets/pimx-readme/11-quick.svg" width="100%" alt="deploy your own"/></p>
 
-Node.js 22.12+ and the package manager declared in package.json. Install dependencies from the checked-in lockfile where available.
-
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/BOT.git
 cd BOT
-
 npm install
-npm run dev
+npx wrangler kv namespace create MEMORY
+# store BOT_TOKEN, WEBHOOK_SECRET and a provider key with: npx wrangler secret put <NAME>
+npm run deploy
+./set-webhook.sh <BOT_TOKEN> <WORKER_URL> [WEBHOOK_SECRET]
 ```
 
-<a id="configuration"></a>
+<p align="center"><img src="assets/pimx-readme/12-tree.svg" width="100%" alt="inside src/"/></p>
 
-## ⚙️ Configuration
+<p align="center"><img src="assets/pimx-readme/13-limits.svg" width="100%" alt="where it stops"/></p>
 
-These names are found in the example configuration or source; not all are required. Check their defaults/usage in those files and supply secrets only in your local or hosting environment.
+<p align="center"><img src="assets/pimx-readme/14-faq.svg" width="100%" alt="ask the bot&#x27;s maker"/></p>
 
-| Name | Role |
-|---|---|
-| `BOT_TOKEN` | Credential/connection setting; keep private |
-| `BYNARA_API_KEY` | Credential/connection setting; keep private |
-| `GEMINI_API_KEY` | Credential/connection setting; keep private |
-| `GROQ_API_KEY` | Credential/connection setting; keep private |
-| `MISTRAL_API_KEY` | Credential/connection setting; keep private |
-| `OPENROUTER_API_KEY` | Credential/connection setting; keep private |
-| `WEBHOOK_SECRET` | Credential/connection setting; keep private |
+<p align="center"><img src="assets/pimx-readme/15-related.svg" width="100%" alt="more PIMX bots"/></p>
 
-Hosting bindings: `MEMORY`.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX AGENT BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-bot"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="TELEGRAM × GEMINI"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SAVE_BOT"><img src="assets/pimx-readme/btn-rel2.svg" height="46" alt="PIMX SAVE BOT"/></a>
+</p>
 
-<a id="usage"></a>
+<p align="center"><img src="assets/pimx-readme/16-credits.svg" width="100%" alt="credits"/></p>
 
-## 🎯 Usage
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-Create a MEMORY KV namespace, configure BOT_TOKEN, WEBHOOK_SECRET and at least one provider key, then deploy and register the Telegram webhook. Set the per-user timezone for reminders.
-
-<a id="project-structure"></a>
-
-## 🗂️ Project structure
-
-| Path | Role |
-|---|---|
-| [`assets/`](assets/) | Brand/media/README assets |
-| [`docs/`](docs/) | Supporting documentation |
-| [`src/`](src/) | Application source |
-| [`package.json`](package.json) | Project entry/configuration file |
-| [`set-webhook.sh`](set-webhook.sh) | Project entry/configuration file |
-| [`wrangler.toml`](wrangler.toml) | Project entry/configuration file |
-
-<a id="commands-and-checks"></a>
-
-## 🧪 Commands and checks
-
-| Command | Purpose |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 Development server |
-
-```bash
-npm run dev
-```
-
-These commands are declared in package.json; the list is not a test execution report. Test commands may need a browser, service or prepared database.
-
-<a id="deployment"></a>
-
-## 🌍 Deployment
-
-Configure KV bindings with your own resource IDs and store secrets using Wrangler secret. Deploy the Worker and register an HTTPS webhook for a bot. Repository resource IDs are not provisioned for your account.
-
-<a id="limitations"></a>
-
-## 📌 Limitations
-
-Worker limits and provider quotas apply. Model catalog entries may require changes as providers evolve. Media functions in src/cf.js are explicitly disabled in this snapshot.
-
-<a id="troubleshooting"></a>
-
-## 🛠️ Troubleshooting
-
-- Authentication/provider errors: verify credentials and selected model/provider.
-- No Telegram updates: check polling/webhook mode and concurrent bot instances.
-- Missing dependencies: use the declared manifest or inspect imports if no manifest is provided.
-
-<a id="contributing"></a>
-
-## 🤝 Contributing
-
-Create a focused branch, verify the affected behavior and explain the change clearly. Keep private data, build outputs and local databases out of commits.
-
-<a id="license"></a>
-
-## 📄 License
-
-No repository-level license file is included in this snapshot. Public visibility alone does not grant reuse rights; contact the repository owner for terms.
-
----
-
-Part of **PIMX** · Documentation in English and Persian.
-
----
-
-<div align="center">
-
-🤖 **PIMX EDGE BOT** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
